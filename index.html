@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Política de Privacidad oficial de Semilla Interactiva (co.menteinteractiva.semillainteractiva), videojuego educativo 100% offline para primera infancia desarrollado por Mente Interactiva.">
+  <meta name="referrer" content="no-referrer">
+  <title>Política de Privacidad | Semilla Interactiva</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231f5c3a'/%3E%3Cpath d='M32 50V29m0 0c0-10-8-16-17-15 0 9 6 16 17 15zm0 0c0-9 7-15 16-14 0 9-6 15-16 14z' fill='none' stroke='%23faf8f3' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <style>
+    @layer base, theme, layout, components, utilities, print;
+
+    @layer theme {
+      :root {
+        /* Raw palette tokens */
+        --bg-page-light: #faf8f3;
+        --bg-surface-light: #ffffff;
+        --bg-subtle-light: #f1f5ee;
+        --bg-accent-soft-light: #e5f2e9;
+        --bg-warm-soft-light: #fdf4e7;
+        --text-primary-light: #1a241d;
+        --text-secondary-light: #3d4e42;
+        --brand-primary-light: #1c5a37;
+        --brand-primary-hover-light: #134227;
+        --brand-warm-light: #874717;
+        --border-subtle-light: #cdd8cf;
+        --border-strong-light: #6d8573;
+        --focus-ring-light: #14532d;
+
+        --bg-page-dark: #111713;
+        --bg-surface-dark: #18211b;
+        --bg-subtle-dark: #1f2b23;
+        --bg-accent-soft-dark: #1b3124;
+        --bg-warm-soft-dark: #2c2419;
+        --text-primary-dark: #eef4ef;
+        --text-secondary-dark: #c0cfc4;
+        --brand-primary-dark: #82dba4;
+        --brand-primary-hover-dark: #a6e8bf;
+        --brand-warm-dark: #f2be83;
+        --border-subtle-dark: #334538;
+        --border-strong-dark: #75947d;
+        --focus-ring-dark: #82dba4;
+
+        /* Semantic tokens (light default + prefers-color-scheme fallback) */
+        --bg-page: var(--bg-page-light);
+        --bg-surface: var(--bg-surface-light);
+        --bg-subtle: var(--bg-subtle-light);
+        --bg-accent-soft: var(--bg-accent-soft-light);
+        --bg-warm-soft: var(--bg-warm-soft-light);
+        --text-primary: var(--text-primary-light);
+        --text-secondary: var(--text-secondary-light);
+        --brand-primary: var(--brand-primary-light);
+        --brand-primary-hover: var(--brand-primary-hover-light);
+        --brand-warm: var(--brand-warm-light);
+        --border-subtle: var(--border-subtle-light);
+        --border-strong: var(--border-strong-light);
+        --focus-ring: var(--focus-ring-light);
+
+        @media (prefers-color-scheme: dark) {
+          --bg-page: var(--bg-page-dark);
+          --bg-surface: var(--bg-surface-dark);
+          --bg-subtle: var(--bg-subtle-dark);
+          --bg-accent-soft: var(--bg-accent-soft-dark);
+          --bg-warm-soft: var(--bg-warm-soft-dark);
+          --text-primary: var(--text-primary-dark);
+          --text-secondary: var(--text-secondary-dark);
+          --brand-primary: var(--brand-primary-dark);
+          --brand-primary-hover: var(--brand-primary-hover-dark);
+          --brand-warm: var(--brand-warm-dark);
+          --border-subtle: var(--border-subtle-dark);
+          --border-strong: var(--border-strong-dark);
+          --focus-ring: var(--focus-ring-dark);
+        }
+
+        @supports (color: light-dark(white, black)) {
+          --bg-page: light-dark(var(--bg-page-light), var(--bg-page-dark));
+          --bg-surface: light-dark(var(--bg-surface-light), var(--bg-surface-dark));
+          --bg-subtle: light-dark(var(--bg-subtle-light), var(--bg-subtle-dark));
+          --bg-accent-soft: light-dark(var(--bg-accent-soft-light), var(--bg-accent-soft-dark));
+          --bg-warm-soft: light-dark(var(--bg-warm-soft-light), var(--bg-warm-soft-dark));
+          --text-primary: light-dark(var(--text-primary-light), var(--text-primary-dark));
+          --text-secondary: light-dark(var(--text-secondary-light), var(--text-secondary-dark));
+          --brand-primary: light-dark(var(--brand-primary-light), var(--brand-primary-dark));
+          --brand-primary-hover: light-dark(var(--brand-primary-hover-light), var(--brand-primary-hover-dark));
+          --brand-warm: light-dark(var(--brand-warm-light), var(--brand-warm-dark));
+          --border-subtle: light-dark(var(--border-subtle-light), var(--border-subtle-dark));
+          --border-strong: light-dark(var(--border-strong-light), var(--border-strong-dark));
+          --focus-ring: light-dark(var(--focus-ring-light), var(--focus-ring-dark));
+        }
+
+        /* Typography & spacing tokens */
+        --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+        --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+        --radius-sm: 0.5rem;
+        --radius-md: 0.875rem;
+        --radius-lg: 1.25rem;
+        --space-xs: 0.5rem;
+        --space-sm: 0.75rem;
+        --space-md: 1.25rem;
+        --space-lg: 1.75rem;
+        --space-xl: 2.5rem;
+        --container-max: 52rem;
+
+        color-scheme: light dark;
+        accent-color: var(--brand-primary);
+      }
+
+      @media (prefers-contrast: more) {
+        :root {
+          --border-subtle: var(--border-strong);
+          --text-secondary: var(--text-primary);
+        }
+      }
+
+      @media (forced-colors: active) {
+        :root {
+          --bg-page: Canvas;
+          --bg-surface: Canvas;
+          --bg-subtle: Canvas;
+          --bg-accent-soft: Canvas;
+          --bg-warm-soft: Canvas;
+          --text-primary: CanvasText;
+          --text-secondary: CanvasText;
+          --brand-primary: LinkText;
+          --brand-primary-hover: LinkText;
+          --brand-warm: CanvasText;
+          --border-subtle: CanvasText;
+          --border-strong: CanvasText;
+          --focus-ring: Highlight;
+        }
+      }
+    }
+
+    @layer base {
+      html {
+        box-sizing: border-box;
+        font-family: var(--font-sans);
+        line-height: 1.65;
+        background-color: var(--bg-page);
+        color: var(--text-primary);
+        text-size-adjust: 100%;
+        scroll-behavior: smooth;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+
+      body,
+      header,
+      nav,
+      main,
+      footer,
+      section,
+      article,
+      aside,
+      div,
+      ul,
+      ol,
+      li,
+      dl,
+      dt,
+      dd,
+      table,
+      thead,
+      tbody,
+      tr,
+      th,
+      td,
+      figure,
+      p,
+      h1,
+      h2,
+      h3 {
+        box-sizing: inherit;
+      }
+
+      body {
+        margin: 0;
+        min-block-size: 100dvh;
+        text-align: start;
+        overflow-wrap: break-word;
+      }
+
+      h1,
+      h2,
+      h3 {
+        color: var(--text-primary);
+        line-height: 1.25;
+        text-wrap: balance;
+        margin-block-start: 0;
+        scroll-margin-block-start: 1.5rem;
+      }
+
+      h1 {
+        font-size: clamp(1.75rem, 1.4rem + 1.6vw, 2.45rem);
+        letter-spacing: -0.015em;
+        margin-block-end: 0.75rem;
+      }
+
+      h2 {
+        font-size: clamp(1.25rem, 1.12rem + 0.65vw, 1.55rem);
+        margin-block-end: 0.85rem;
+      }
+
+      h3 {
+        font-size: clamp(1.05rem, 1rem + 0.25vw, 1.18rem);
+        margin-block-start: 1.35rem;
+        margin-block-end: 0.5rem;
+      }
+
+      p,
+      li,
+      dd {
+        text-wrap: pretty;
+        max-inline-size: 68ch;
+      }
+
+      p {
+        margin-block: 0 1rem;
+      }
+
+      p:last-child {
+        margin-block-end: 0;
+      }
+
+      ul,
+      ol {
+        margin-block: 0 1rem;
+        padding-inline-start: 1.4rem;
+      }
+
+      li + li {
+        margin-block-start: 0.45rem;
+      }
+
+      a {
+        color: var(--brand-primary);
+        text-decoration-thickness: 0.09em;
+        text-underline-offset: 0.2em;
+      }
+
+      a:hover {
+        color: var(--brand-primary-hover);
+      }
+
+      :where(a:any-link, [tabindex="-1"]):focus-visible {
+        outline: 3px solid var(--focus-ring);
+        outline-offset: 3px;
+        border-radius: 0.25rem;
+      }
+
+      code {
+        font-family: var(--font-mono);
+        font-size: 0.92em;
+        background-color: var(--bg-subtle);
+        color: var(--text-primary);
+        padding-block: 0.12em;
+        padding-inline: 0.38em;
+        border-radius: 0.35rem;
+        border: 1px solid var(--border-subtle);
+        overflow-wrap: anywhere;
+      }
+
+      strong {
+        color: var(--text-primary);
+        font-weight: 650;
+      }
+    }
+
+    @layer layout {
+      .page-shell {
+        max-inline-size: var(--container-max);
+        margin-inline: auto;
+        padding-inline: clamp(1rem, 3.5vw, 2rem);
+        padding-block: clamp(1.25rem, 3.5vw, 2.5rem) 3rem;
+      }
+
+      .site-header {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-lg);
+        padding: clamp(1.25rem, 3.5vw, 2.25rem);
+        margin-block-end: var(--space-lg);
+        container-type: inline-size;
+      }
+
+      .policy-main {
+        display: grid;
+        gap: var(--space-lg);
+      }
+
+      .policy-section {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-lg);
+        padding: clamp(1.25rem, 3.5vw, 2rem);
+        container-type: inline-size;
+      }
+
+      .site-footer {
+        margin-block-start: var(--space-xl);
+        padding-block-start: var(--space-md);
+        border-block-start: 1px solid var(--border-subtle);
+        color: var(--text-secondary);
+        font-size: 0.9375rem;
+      }
+    }
+
+    @layer components {
+      .skip-link {
+        position: fixed;
+        inset-block-start: 0.75rem;
+        inset-inline-start: 0.75rem;
+        z-index: 100;
+        background-color: var(--brand-primary);
+        color: var(--bg-surface);
+        padding-block: 0.65rem;
+        padding-inline: 1rem;
+        border-radius: var(--radius-sm);
+        font-weight: 650;
+        text-decoration: none;
+        min-block-size: 2.75rem;
+        display: inline-flex;
+        align-items: center;
+      }
+
+      .brand-row {
+        display: flex;
+        align-items: center;
+        gap: 0.85rem;
+        margin-block-end: 1rem;
+      }
+
+      .brand-mark {
+        flex-shrink: 0;
+        inline-size: 3rem;
+        block-size: 3rem;
+        border-radius: var(--radius-md);
+        background-color: var(--bg-accent-soft);
+        border: 1px solid var(--border-subtle);
+        color: var(--brand-primary);
+        display: grid;
+        place-items: center;
+      }
+
+      .brand-meta {
+        display: flex;
+        flex-direction: column;
+        gap: 0.15rem;
+      }
+
+      .brand-eyebrow {
+        font-size: 0.875rem;
+        font-weight: 650;
+        color: var(--brand-primary);
+        margin: 0;
+      }
+
+      .brand-subtitle {
+        font-size: 0.9375rem;
+        color: var(--text-secondary);
+        margin: 0;
+      }
+
+      .lead {
+        font-size: 1.0625rem;
+        color: var(--text-secondary);
+        margin-block-end: 1.25rem;
+      }
+
+      .meta-grid {
+        display: grid;
+        gap: 0.75rem 1.25rem;
+        margin: 0;
+        padding: 1rem 1.15rem;
+        background-color: var(--bg-subtle);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-md);
+      }
+
+      @container (min-width: 34rem) {
+        .meta-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      .meta-item {
+        display: flex;
+        flex-direction: column;
+        gap: 0.15rem;
+      }
+
+      .meta-item dt {
+        font-size: 0.8125rem;
+        font-weight: 650;
+        color: var(--text-secondary);
+      }
+
+      .meta-item dd {
+        margin: 0;
+        font-size: 0.95rem;
+        color: var(--text-primary);
+      }
+
+      .toc {
+        margin-block-start: 1.35rem;
+        padding-block-start: 1.15rem;
+        border-block-start: 1px solid var(--border-subtle);
+      }
+
+      .toc-title {
+        font-size: 0.9375rem;
+        font-weight: 650;
+        color: var(--text-secondary);
+        margin-block: 0 0.65rem;
+      }
+
+      .toc-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+
+      .toc-list li {
+        margin: 0;
+      }
+
+      .toc-list a {
+        display: inline-flex;
+        align-items: center;
+        min-block-size: 2.25rem;
+        padding-block: 0.35rem;
+        padding-inline: 0.75rem;
+        border-radius: 999px;
+        background-color: var(--bg-subtle);
+        border: 1px solid var(--border-subtle);
+        font-size: 0.9rem;
+        font-weight: 550;
+        text-decoration: none;
+        color: var(--text-primary);
+      }
+
+      .toc-list a:hover {
+        background-color: var(--bg-accent-soft);
+        border-color: var(--brand-primary);
+        color: var(--brand-primary);
+      }
+
+      @media (pointer: coarse) {
+        .toc-list a,
+        .contact-link {
+          min-block-size: 2.75rem;
+        }
+      }
+
+      .summary-banner {
+        background-color: var(--bg-accent-soft);
+        border: 1px solid var(--border-strong);
+        border-inline-start: 5px solid var(--brand-primary);
+        border-radius: var(--radius-lg);
+        padding: clamp(1.25rem, 3.5vw, 1.85rem);
+        container-type: inline-size;
+      }
+
+      .summary-pills {
+        list-style: none;
+        padding: 0;
+        margin: 1rem 0 0;
+        display: grid;
+        gap: 0.75rem;
+      }
+
+      @container (min-width: 32rem) {
+        .summary-pills {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      .summary-pill {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.65rem;
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-md);
+        padding: 0.85rem 1rem;
+        margin: 0;
+      }
+
+      .pill-icon {
+        flex-shrink: 0;
+        inline-size: 1.35rem;
+        block-size: 1.35rem;
+        margin-block-start: 0.15rem;
+        color: var(--brand-primary);
+      }
+
+      .pill-copy {
+        display: flex;
+        flex-direction: column;
+        gap: 0.15rem;
+        font-size: 0.9375rem;
+      }
+
+      .pill-copy span {
+        color: var(--text-secondary);
+      }
+
+      .section-heading {
+        display: flex;
+        align-items: baseline;
+        gap: 0.6rem;
+      }
+
+      .section-num {
+        font-size: 0.9rem;
+        font-weight: 700;
+        color: var(--brand-warm);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .callout {
+        background-color: var(--bg-warm-soft);
+        border: 1px solid var(--border-subtle);
+        border-inline-start: 4px solid var(--brand-warm);
+        border-radius: var(--radius-md);
+        padding: 1rem 1.15rem;
+        margin-block: 1rem 0;
+      }
+
+      .callout p {
+        margin: 0;
+      }
+
+      .data-table {
+        inline-size: 100%;
+        border-collapse: collapse;
+        margin-block: 1rem;
+        font-size: 0.95rem;
+      }
+
+      .data-table caption {
+        text-align: start;
+        font-weight: 650;
+        color: var(--text-secondary);
+        margin-block-end: 0.65rem;
+      }
+
+      .data-table th,
+      .data-table td {
+        text-align: start;
+        vertical-align: top;
+        padding-block: 0.75rem;
+        padding-inline: 0.85rem;
+        border-block-end: 1px solid var(--border-subtle);
+      }
+
+      .data-table thead th {
+        background-color: var(--bg-subtle);
+        color: var(--text-primary);
+        font-weight: 650;
+        border-block-start: 1px solid var(--border-subtle);
+        text-wrap: balance;
+      }
+
+      .data-table tbody th {
+        font-weight: 600;
+        color: var(--text-primary);
+        inline-size: 42%;
+      }
+
+      .status-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        font-weight: 650;
+        color: var(--brand-primary);
+        background-color: var(--bg-accent-soft);
+        border: 1px solid var(--border-subtle);
+        border-radius: 999px;
+        padding-block: 0.15rem;
+        padding-inline: 0.6rem;
+        font-size: 0.875rem;
+      }
+
+      .contact-card {
+        background-color: var(--bg-subtle);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-md);
+        padding: 1.15rem 1.25rem;
+        margin-block-start: 1rem;
+      }
+
+      .contact-card dl {
+        margin: 0;
+        display: grid;
+        gap: 0.65rem;
+      }
+
+      .contact-card dt {
+        font-size: 0.85rem;
+        font-weight: 650;
+        color: var(--text-secondary);
+      }
+
+      .contact-card dd {
+        margin: 0.1rem 0 0;
+      }
+
+      .contact-link {
+        display: inline-flex;
+        align-items: center;
+        min-block-size: 2.25rem;
+        font-weight: 650;
+        overflow-wrap: anywhere;
+      }
+
+      .footer-meta {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 0.75rem 1.5rem;
+        align-items: center;
+      }
+
+      .back-to-top {
+        display: inline-flex;
+        align-items: center;
+        min-block-size: 2.25rem;
+        font-weight: 600;
+      }
+    }
+
+    @layer utilities {
+      .visually-hidden:where(:not(:focus-within, :active)) {
+        position: absolute !important;
+        clip-path: inset(50%) !important;
+        overflow: hidden !important;
+        inline-size: 1px !important;
+        block-size: 1px !important;
+        margin: -1px !important;
+        padding: 0 !important;
+        border: 0 !important;
+        white-space: nowrap !important;
+      }
+    }
+
+    @layer print {
+      @media print {
+        :root {
+          color-scheme: light;
+        }
+
+        body {
+          background-color: #ffffff;
+          color: #000000;
+          font-size: 11pt;
+        }
+
+        .skip-link,
+        .toc,
+        .back-to-top {
+          display: none;
+        }
+
+        .site-header,
+        .summary-banner,
+        .policy-section,
+        .summary-pill,
+        .meta-grid,
+        .callout,
+        .contact-card {
+          background-color: #ffffff;
+          border-color: #999999;
+          break-inside: avoid;
+        }
+
+        a {
+          color: #000000;
+          text-decoration: underline;
+        }
+      }
+    }
+  </style>
+</head>
+<body id="inicio">
+  <a href="#contenido-principal" class="skip-link visually-hidden">Saltar al contenido principal</a>
+
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand-row">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 21V11"></path>
+            <path d="M12 11C12 6.5 8.5 4 4.5 4.5C4.5 8.5 7.5 11.5 12 11Z"></path>
+            <path d="M12 13C12 8.8 15.2 6.5 19.5 7C19.5 10.8 16.5 13.5 12 13Z"></path>
+          </svg>
+        </div>
+        <div class="brand-meta">
+          <p class="brand-eyebrow">Mente Interactiva · Documento oficial</p>
+          <p class="brand-subtitle">Aplicación educativa para primera infancia (3 a 6 años)</p>
+        </div>
+      </div>
+
+      <h1 id="contenido-principal" tabindex="-1">Política de Privacidad de Semilla Interactiva</h1>
+      <p class="lead">
+        En <strong>Semilla Interactiva</strong> protegemos la privacidad de los niños, niñas y sus familias de la forma más simple y transparente posible: <strong>no recopilamos, no almacenamos en servidores y no compartimos ningún dato personal ni técnico</strong>.
+      </p>
+
+      <dl class="meta-grid">
+        <div class="meta-item">
+          <dt>Aplicación</dt>
+          <dd>Semilla Interactiva</dd>
+        </div>
+        <div class="meta-item">
+          <dt>Identificador de paquete (<span lang="en">Android</span>)</dt>
+          <dd><code>co.menteinteractiva.semillainteractiva</code></dd>
+        </div>
+        <div class="meta-item">
+          <dt>Desarrollador / Estudio</dt>
+          <dd>Mente Interactiva (Juan Guillermo Caicedo Castaño, Medellín, Colombia)</dd>
+        </div>
+        <div class="meta-item">
+          <dt>Última actualización</dt>
+          <dd><time datetime="2026-12-07">7 de diciembre de 2026</time></dd>
+        </div>
+        <div class="meta-item">
+          <dt>Público objetivo</dt>
+          <dd>Niños y niñas de 3 a 6 años y sus familias</dd>
+        </div>
+        <div class="meta-item">
+          <dt>Contacto oficial</dt>
+          <dd><a href="mailto:contacto.menteinteractiva@gmail.com">contacto.menteinteractiva@gmail.com</a></dd>
+        </div>
+      </dl>
+
+      <nav class="toc" aria-label="Secciones de la política de privacidad">
+        <p class="toc-title">Contenido de esta política</p>
+        <ul class="toc-list">
+          <li><a href="#resumen">Resumen rápido</a></li>
+          <li><a href="#quienes-somos">1. Quiénes somos</a></li>
+          <li><a href="#cero-datos">2. Cero recopilación</a></li>
+          <li><a href="#offline-local">3. Uso offline y datos locales</a></li>
+          <li><a href="#entorno-seguro">4. Entorno seguro</a></li>
+          <li><a href="#permisos">5. Permisos y Seguridad de Datos</a></li>
+          <li><a href="#cumplimiento">6. Cumplimiento legal</a></li>
+          <li><a href="#cambios">7. Cambios y esta web</a></li>
+          <li><a href="#contacto">8. Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="policy-main">
+      <section id="resumen" class="summary-banner">
+        <h2>En pocas palabras (para familias y revisores)</h2>
+        <p>
+          Semilla Interactiva está diseñada desde su arquitectura para ofrecer un espacio tranquilo, educativo y privado para la primera infancia.
+        </p>
+        <ul class="summary-pills" role="list">
+          <li class="summary-pill">
+            <svg class="pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <path d="m9 12 2 2 4-4"></path>
+            </svg>
+            <div class="pill-copy">
+              <strong>Cero recopilación de datos</strong>
+              <span>No solicitamos nombres, correos, fotos ni identificadores del dispositivo.</span>
+            </div>
+          </li>
+          <li class="summary-pill">
+            <svg class="pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 2l20 20"></path>
+              <path d="M8.5 16.5a5 5 0 0 1 7 0"></path>
+              <path d="M5 12.859a10 10 0 0 1 5.17-2.69"></path>
+              <path d="M19 12.859a10 10 0 0 0-2.007-1.523"></path>
+              <path d="M12 20h.01"></path>
+            </svg>
+            <div class="pill-copy">
+              <strong>100% <span lang="en">offline</span></strong>
+              <span>Funciona sin conexión a internet y no envía información a servidores externos.</span>
+            </div>
+          </li>
+          <li class="summary-pill">
+            <svg class="pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="m4.9 4.9 14.2 14.2"></path>
+            </svg>
+            <div class="pill-copy">
+              <strong>Sin anuncios ni compras</strong>
+              <span>Sin publicidad de terceros, sin microtransacciones y sin enlaces externos sin control.</span>
+            </div>
+          </li>
+          <li class="summary-pill">
+            <svg class="pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="11" width="18" height="11" rx="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+            <div class="pill-copy">
+              <strong>Sin permisos especiales</strong>
+              <span>No pide acceso a cámara, micrófono, ubicación, contactos ni archivos del usuario.</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="quienes-somos" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-num" aria-hidden="true">1.</span>
+          <span>Quiénes somos y alcance de esta política</span>
+        </h2>
+        <p>
+          Esta Política de Privacidad aplica exclusivamente a la aplicación móvil <strong>Semilla Interactiva</strong> (identificador de paquete <code>co.menteinteractiva.semillainteractiva</code>), desarrollada y publicada por <strong>Mente Interactiva</strong> (Juan Guillermo Caicedo Castaño, con domicilio en Medellín, Colombia).
+        </p>
+        <p>
+          Semilla Interactiva es un videojuego educativo dirigido a <strong>niños y niñas de 3 a 6 años</strong> (primera infancia), pensado para disfrutarse en compañía de madres, padres, cuidadores y docentes.
+        </p>
+      </section>
+
+      <section id="cero-datos" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-num" aria-hidden="true">2.</span>
+          <span>Cero recopilación, almacenamiento externo ni intercambio de datos</span>
+        </h2>
+        <p>
+          Semilla Interactiva <strong>no recopila, no solicita, no transmite, no vende ni comparte</strong> ningún tipo de información personal o técnica de los menores ni de los adultos responsables, ni con Mente Interactiva ni con terceros.
+        </p>
+        <p>En concreto, la aplicación:</p>
+        <ul>
+          <li><strong>No tiene registro ni cuentas de usuario:</strong> no solicita nombre, edad, fecha de nacimiento, correo electrónico, teléfono, fotografía ni perfiles en la nube.</li>
+          <li><strong>No recopila datos técnicos ni telemetría:</strong> no utiliza herramientas de analítica, seguimiento de uso, reportes automáticos de fallos en línea ni SDKs de terceros para perfilado.</li>
+          <li><strong>No accede ni transmite identificadores:</strong> no consulta ni comparte el identificador de publicidad de Android (<code>AD_ID</code>), direcciones IP, identificadores de hardware ni ubicaciones aproximadas o precisas.</li>
+          <li><strong>No tiene servidores propios ni de terceros conectados:</strong> no existe transferencia nacional ni internacional de datos porque ningún dato sale del dispositivo.</li>
+        </ul>
+      </section>
+
+      <section id="offline-local" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-num" aria-hidden="true">3.</span>
+          <span>Funcionamiento 100% <span lang="en">offline</span> y almacenamiento local</span>
+        </h2>
+        <p>
+          Semilla Interactiva funciona de manera <strong>100% <span lang="en">offline</span></strong> y no requiere conexión a internet para jugar ni para acceder a sus actividades educativas.
+        </p>
+        <p>
+          Todo progreso de juego, preferencia básica o estado temporal se guarda únicamente en el <strong>almacenamiento interno privado propio de la aplicación</strong> dentro del dispositivo del usuario. Mente Interactiva no tiene acceso remoto a esa información.
+        </p>
+        <div class="callout">
+          <p>
+            <strong>Cómo eliminar los datos locales:</strong> los padres, cuidadores o titulares del dispositivo pueden borrar en cualquier momento el progreso guardado localmente desde los ajustes del sistema Android (<em>Ajustes &gt; Aplicaciones &gt; Semilla Interactiva &gt; Almacenamiento &gt; Borrar datos</em>) o simplemente desinstalando la aplicación.
+          </p>
+        </div>
+      </section>
+
+      <section id="entorno-seguro" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-num" aria-hidden="true">4.</span>
+          <span>Entorno seguro para la primera infancia</span>
+        </h2>
+        <p>
+          Para garantizar una experiencia segura y sin distracciones ni riesgos comerciales para niñas y niños de 3 a 6 años, Semilla Interactiva cumple estrictamente las siguientes garantías:
+        </p>
+        <ul>
+          <li><strong>Sin anuncios:</strong> no integra redes publicitarias ni muestra banners, videos intersticiales ni promociones de terceros.</li>
+          <li><strong>Sin compras integradas:</strong> no contiene suscripciones, tiendas virtuales ni micropagos dentro de la aplicación.</li>
+          <li><strong>Sin funciones sociales ni chat:</strong> no permite comunicación con otros usuarios ni publicación de contenido en internet.</li>
+          <li><strong>Sin enlaces externos sin control:</strong> la experiencia de juego no dirige a los niños hacia sitios web externos, redes sociales ni tiendas fuera de control parental.</li>
+        </ul>
+      </section>
+
+      <section id="permisos" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-num" aria-hidden="true">5.</span>
+          <span>Permisos del dispositivo y Seguridad de Datos (<span lang="en">Google Play Data Safety</span>)</span>
+        </h2>
+        <p>
+          Semilla Interactiva <strong>no solicita ningún permiso especial ni peligroso en Android</strong>. No accede a micrófono, cámara, ubicación, contactos, registros de llamadas, archivos personales del usuario ni al identificador de publicidad (<code>AD_ID</code>). Solo utiliza el espacio interno privado que el sistema operativo asigna por defecto a la aplicación para su funcionamiento local sin conexión.
+        </p>
+
+        <table class="data-table">
+          <caption>Resumen de transparencia alineado con la sección de Seguridad de Datos de Google Play</caption>
+          <thead>
+            <tr>
+              <th scope="col">Aspecto evaluado</th>
+              <th scope="col">Estado en Semilla Interactiva</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Datos personales recopilados</th>
+              <td><span class="status-tag"><span aria-hidden="true">✓</span> Ninguno</span> — No se recopilan datos personales ni identificables.</td>
+            </tr>
+            <tr>
+              <th scope="row">Datos compartidos con terceros</th>
+              <td><span class="status-tag"><span aria-hidden="true">✓</span> Ninguno</span> — No se comparten datos con terceros ni redes de publicidad.</td>
+            </tr>
+            <tr>
+              <th scope="row">Conexión a internet y servidores</th>
+              <td><span class="status-tag"><span aria-hidden="true">✓</span> 100% <span lang="en">offline</span></span> — No requiere conexión ni transmite datos fuera del dispositivo.</td>
+            </tr>
+            <tr>
+              <th scope="row">Permisos sensibles de Android</th>
+              <td><span class="status-tag"><span aria-hidden="true">✓</span> Ninguno</span> — Sin acceso a cámara, micrófono, ubicación, contactos, archivos ni <code>AD_ID</code>.</td>
+            </tr>
+            <tr>
+              <th scope="row">Almacenamiento de progreso</th>
+              <td><span class="status-tag"><span aria-hidden="true">✓</span> Solo local</span> — Exclusivamente en el almacenamiento interno privado de la app.</td>
+            </tr>
+            <tr>
+              <th scope="row">Anuncios y compras integradas</th>
+              <td><span class="status-tag"><span aria-hidden="true">✓</span> Ninguno</span> — Sin publicidad, sin compras integradas y sin enlaces externos sin control.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="cumplimiento" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-num" aria-hidden="true">6.</span>
+          <span>Marco de cumplimiento normativo y derechos de las familias</span>
+        </h2>
+        <p>
+          Por su diseño de cero recopilación de datos y funcionamiento estrictamente local, Semilla Interactiva está alineada con las exigencias internacionales y colombianas de protección a la niñez:
+        </p>
+        <ul>
+          <li>
+            <strong>Política de Familias de Google Play:</strong> cumple los requisitos para aplicaciones diseñadas para niños, al no recopilar información personal ni identificadores del dispositivo, no integrar SDKs no certificados, no mostrar anuncios y no exponer a los menores a enlaces externos sin control.
+          </li>
+          <li>
+            <strong><span lang="en">COPPA</span> (<span lang="en">Children's Online Privacy Protection Act</span>, EE. UU.):</strong> no recopila de forma consciente ni técnica información personal de menores de 13 años ni realiza seguimiento en línea.
+          </li>
+          <li>
+            <strong>Ley 1581 de 2012 y Decreto 1377 de 2013 (Colombia):</strong> respeta el derecho constitucional de <em>Habeas Data</em> y el principio de prevalencia del interés superior de los niños, niñas y adolescentes (artículo 7 de la Ley 1581 de 2012), absteniéndose de realizar tratamiento de datos personales dentro de la aplicación.
+          </li>
+        </ul>
+
+        <h3>Comunicaciones voluntarias por correo electrónico</h3>
+        <p>
+          Si un padre, madre, cuidador, docente o revisor nos escribe voluntariamente al correo oficial de contacto para realizar una consulta, solicitud de soporte o ejercer derechos relacionados con la protección de datos, utilizaremos su dirección de correo únicamente para responder a su mensaje. No la incorporaremos a listas promocionales ni la compartiremos con terceros, y podrá solicitar la eliminación de esa correspondencia en cualquier momento escribiendo al mismo correo.
+        </p>
+      </section>
+
+      <section id="cambios" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-num" aria-hidden="true">7.</span>
+          <span>Cambios en esta política y privacidad de esta página web</span>
+        </h2>
+        <p>
+          Si en una versión futura de Semilla Interactiva se modificara el funcionamiento técnico de la aplicación de manera relevante para la privacidad, actualizaremos previamente esta Política de Privacidad e indicaremos la nueva fecha en la parte superior de esta página antes de publicar dichos cambios en Google Play.
+        </p>
+        <p>
+          En coherencia con nuestra filosofía de cero rastreo, <strong>esta página web informativa tampoco utiliza cookies, analítica web, JavaScript de seguimiento ni fuentes externas</strong>.
+        </p>
+      </section>
+
+      <section id="contacto" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-num" aria-hidden="true">8.</span>
+          <span>Contacto oficial</span>
+        </h2>
+        <p>
+          Si tienes preguntas, sugerencias o inquietudes sobre esta Política de Privacidad o sobre el funcionamiento de Semilla Interactiva, puedes comunicarte directamente con el desarrollador responsable:
+        </p>
+
+        <div class="contact-card">
+          <dl>
+            <div>
+              <dt>Estudio / Desarrollador</dt>
+              <dd>Mente Interactiva — Juan Guillermo Caicedo Castaño</dd>
+            </div>
+            <div>
+              <dt>Ubicación</dt>
+              <dd>Medellín, Colombia</dd>
+            </div>
+            <div>
+              <dt>Aplicación</dt>
+              <dd>Semilla Interactiva (<code>co.menteinteractiva.semillainteractiva</code>)</dd>
+            </div>
+            <div>
+              <dt>Correo electrónico oficial</dt>
+              <dd>
+                <a class="contact-link" href="mailto:contacto.menteinteractiva@gmail.com">contacto.menteinteractiva@gmail.com</a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-meta">
+        <p>
+          <strong>Semilla Interactiva</strong> · Mente Interactiva (Medellín, Colombia) · Última actualización: <time datetime="2026-12-07">7 de diciembre de 2026</time>.
+        </p>
+        <a class="back-to-top" href="#contenido-principal">Volver al inicio</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
